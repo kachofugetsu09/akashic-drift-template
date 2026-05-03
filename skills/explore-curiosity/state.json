@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "status": "idle",
+  "run_count": 0,
+  "next": "首次运行先读 queue.md；如果队列为空，生成轻量问题队列并发送第一条。"
+}
